@@ -1,0 +1,35 @@
+# Build output
+build/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Compiled objects
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Libraries
+*.lib
+*.a
+
+# Executables
+*.exe
+*.out
+
+# Debug files
+*.d
+*.su
+*.i
+*.s.bak
+
+# OS files
+.DS_Store
+Thumbs.db
